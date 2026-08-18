@@ -438,7 +438,7 @@ function onCanvasMouseDown( event )
 		flatten();
 
 		data = flattenCanvas.getContext("2d").getImageData(0, 0, flattenCanvas.width, flattenCanvas.height).data;
-		position = (event.clientX + (event.clientY * canvas.width)) * 4;
+		position = (Math.floor(event.clientX * PIXEL_RATIO) + (Math.floor(event.clientY * PIXEL_RATIO) * canvas.width)) * 4;
 
 		foregroundColorSelector.setColor( [ data[position], data[position + 1], data[position + 2] ] );
 
