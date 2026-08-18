@@ -220,6 +220,7 @@ function onWindowKeyDown( event )
 
 		case 18: // Alt
 			altKeyIsDown = true;
+			canvas.style.cursor = "url('media/eyedropper.cur'), auto";
 			break;
 
 		case 68: // d
@@ -243,6 +244,7 @@ function onWindowKeyUp( event )
 
 		case 18: // Alt
 			altKeyIsDown = false;
+			canvas.style.cursor = 'crosshair';
 			break;
 
 		case 82: // r
